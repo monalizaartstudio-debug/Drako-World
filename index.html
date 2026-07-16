@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drako | عالم دراكو</title>
+    <meta name="description" content="أهلاً بيك في عالم دراكو - مصمم جرافيك واجهات مستخدم.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for futuristic look -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Canvas for Particles -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header / Nav -->
+    <header>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#portfolio">الأعمال</a>
+            <a href="#links">الروابط</a>
+        </nav>
+        <img src="assets/main-logo.jpeg" alt="Drako Logo" class="nav-logo">
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section page-section active-page">
+        <div class="hero-content" data-reveal="left">
+            <h1 class="glitch-text" data-text="أهلاً بيك في عالم دراكو">أهلاً بيك في عالم دراكو</h1>
+            <p class="subtitle">تصميمات برا الصندوق وبيع وشراء الحسابات</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary nav-btn">شوف شغلنا</a>
+                <a href="#links" class="btn-secondary nav-btn">الروابط</a>
+            </div>
+        </div>
+        <div class="hero-visual" data-reveal="right">
+            <div class="glowing-frame">
+                <div class="frame-border"></div>
+                <div class="frame-content">
+                    <img src="assets/main-logo.jpeg" alt="Drako Logo" id="hero-logo" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop'; this.classList.add('fallback-img');">
+                </div>
+                <div class="floating-particles">
+                    <span class="p1"></span><span class="p2"></span><span class="p3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section page-section">
+        <div class="section-header" data-reveal="up">
+            <h2>شغلنا <span>اللي فات</span></h2>
+            <div class="header-line"></div>
+        </div>
+        
+        <!-- Pricing Section (Inside Portfolio) -->
+        <div class="pricing-container" data-reveal="up">
+            <h3 class="category-title">أسعارنا</h3>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h4>أي لوجو</h4>
+                    <p class="price"><span>50ج</span></p>
+                </div>
+                <div class="price-card">
+                    <h4>أي بنر</h4>
+                    <p class="price"><span>50ج</span></p>
+                </div>
+                <div class="price-card">
+                    <h4>أي ملصق</h4>
+                    <p class="price"><span>10ج</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Grids (Populated by JS) -->
+        <h3 class="category-title" data-reveal="up" style="margin-top: 80px;">البنرات</h3>
+        <div class="portfolio-grid" id="banners-grid">
+            <!-- Banner Cards will be injected here -->
+        </div>
+
+        <h3 class="category-title" data-reveal="up" style="margin-top: 60px;">اللوجوهات</h3>
+        <div class="portfolio-grid" id="logos-grid">
+            <!-- Logo Cards will be injected here -->
+        </div>
+        <h3 class="category-title" data-reveal="up" style="margin-top: 60px;">الستيكرات</h3>
+        <div class="portfolio-grid" id="stickers-grid">
+            <!-- Sticker Cards will be injected here -->
+        </div>
+    </section>
+
+    <!-- Links Section -->
+    <section id="links" class="links-section page-section">
+        <div class="links-card" data-reveal="scale">
+            <div class="card-glow"></div>
+            <div class="card-content">
+                <div class="profile-icon">
+                    <img src="assets/main-logo.jpeg" alt="Drako Logo" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                </div>
+                <h2 class="designer-name">Drako Links</h2>
+                
+                <div class="links-list">
+                    <a href="https://whatsapp.com/channel/0029VbAwYowBadmV7SUdFc40" target="_blank" class="link-btn">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>قناة الضمان والاثباتات</span>
+                    </a>
+                    <a href="https://chat.whatsapp.com/BcY0rDrwJxWAHsQaNiOEzp" target="_blank" class="link-btn">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>متجر الحسابات</span>
+                    </a>
+                    <a href="https://www.facebook.com/share/p/1RTMdSAS89/" target="_blank" class="link-btn">
+                        <i class="fa-brands fa-facebook"></i>
+                        <span>بوست ضمان الفيسبوك</span>
+                    </a>
+                    <a href="https://wa.me/201028060035?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%D8%8C%20%D8%AC%D9%8A%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1." target="_blank" class="link-btn">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>التواصل مباشر</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Drako Universe. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/201028060035?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%D8%8C%20%D8%AC%D9%8A%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%88%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1." target="_blank" class="floating-wa">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
